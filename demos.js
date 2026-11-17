@@ -42,7 +42,7 @@
 const demos = [
   {
     title: "Advanced motion tracking",
-    description: "Bring motion tracking into your coaching without specialist software. Follow movement paths and changing angles directly in INFORM.",
+    description: "Follow movement paths and changing angles to support your own observations. Motion tracking is included with Personal, Coach and Coach Plus.",
     details: [
       "Select a point, object or body to track.",
       "Follow its movement through the clip.",
@@ -182,7 +182,7 @@ const demos = [
     copy.className = "demo-copy";
     const heading = document.createElement("h2");
     heading.className = "tracking-heading";
-    heading.textContent = "Analyse movement with advanced motion tracking";
+    heading.textContent = "Follow the movement. Review the details.";
     const summary = document.createElement("p");
     summary.textContent = demo.description;
     copy.append(heading, summary);

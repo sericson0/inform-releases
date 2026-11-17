@@ -1121,7 +1121,7 @@ h1, h2, h3, h4,
 :root {
   --brand-dark: #0B0B0B;
   --brand-action: #3D3D3D;
-  --brand-highlight: #C9F879;
+  --brand-highlight: #C6E474;
   --brand-tint: #E8E8E5;
   --brand-paper: #F5F3EE;
   --brand-ink: #242424;
@@ -1433,7 +1433,7 @@ body > footer,
 .home .benefit-grid h3 { font-size: var(--type-intro); line-height: 1.3; color: var(--heading-blue); margin: 0 0 14px; }
 .benefit-grid p { line-height: 1.65; margin: 0; }
 .business-usecases { display: grid; grid-template-columns: 1fr 1fr; gap: 44px; margin-top: 44px; }
-.business-usecases article { border-top: 1px solid #C9F87966; padding-top: 24px; }
+.business-usecases article { border-top: 1px solid #C6E47466; padding-top: 24px; }
 .home #business .business-usecases h3 { font-size: var(--type-intro); color: var(--brand-highlight); line-height: 1.3; margin: 0 0 14px; }
 .home #business .business-usecases p { color: #B8B8B2; max-width: 34em; line-height: 1.65; }
 .home > main > #demo { background: var(--brand-tint); }
@@ -1473,7 +1473,7 @@ body > footer,
 .home .hero-business-paths .btn-outline { background: transparent; color: var(--brand-paper); border: 1px solid var(--brand-highlight); }
 .home #business .business-intro { color: #B8B8B2; max-width: 42em; }
 .business-offers { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-top: 36px; }
-.business-offer { display: flex; flex-direction: column; align-items: flex-start; border: 1px solid #C9F87966; border-radius: 24px; padding: 30px; scroll-margin-top: 110px; }
+.business-offer { display: flex; flex-direction: column; align-items: flex-start; border: 1px solid #C6E47466; border-radius: 24px; padding: 30px; scroll-margin-top: 110px; }
 .home #business .business-offer h3 { font-size: var(--type-feature); color: var(--brand-paper); line-height: 1.2; margin: 12px 0 20px; }
 .home #business .business-offer p:not(.eyebrow) { color: #B8B8B2; line-height: 1.65; }
 .business-offer ul { padding-left: 20px; margin: 6px 0 28px; color: #B8B8B2; }
@@ -1578,7 +1578,7 @@ p .inform-wordmark, p .inline-wordmark { font-weight: 800; }
 :root {
   --brand-surface: #171717;
   --brand-raised: #242424;
-  --brand-lime: #C9F879;
+  --brand-lime: #C6E474;
 }
 body > header { background: rgb(11 11 11 / 96%); border-bottom-color: #383A34; }
 body > footer, .home > main > #business { background: var(--brand-surface); }
@@ -1625,34 +1625,34 @@ body > header, body > footer, .updates-dialog { --accent-lo: #242424; }
 @media (max-width: 480px) { :root .brand .brand-logo { width: 160px; } }
 
 /* Balanced brand surfaces: dark framing, paper content, graphite business. */
-:root body.home > main > #testimonials { --bg: #C9F879; --text: #242424; --muted: #3D3D3D; --accent: #3D3D3D; background: #C9F879; color: #242424; }
+:root body.home > main > #testimonials { --bg: #C6E474; --text: #242424; --muted: #3D3D3D; --accent: #3D3D3D; background: #C6E474; color: #242424; }
 :root body.home > main > #features, :root body.home > main > #why-inform, :root body.home > main > #faq { background: #F5F3EE; --bg: #F5F3EE; --device-surface: #F5F3EE; }
 :root body.home > main > #demo { background: #E8E8E5; --bg: #E8E8E5; }
 :root body.home > main > #business { background: #242424; --bg: #242424; }
 :root .home #business .business-offer { background: #171717; }
 
-/* Motion tracking and testimonials use the approved neon-lime bands. */
-:root body.home > main > #demos { --bg: #C9F879; --text: #242424; --muted: #3D3D3D; --accent: #3D3D3D; background: #C9F879; color: #242424; }
+/* Motion tracking and testimonials use the app’s calmer-lime bands. */
+:root body.home > main > #demos { --bg: #C6E474; --text: #242424; --muted: #3D3D3D; --accent: #3D3D3D; background: #C6E474; color: #242424; }
 
 /* Lime outline icons sit on graphite for legibility on paper sections. */
-:root .discipline-icon, :root .context-icon { color: #C9F879; background: #242424; border-radius: 10px; padding: 5px; box-sizing: content-box; }
-:root .workflow-number, :root .home #demos ol.demo-details li::before { background: #242424; color: #C9F879; border-color: #242424; }
+:root .discipline-icon, :root .context-icon { color: #C6E474; background: #242424; border-radius: 10px; padding: 5px; box-sizing: content-box; }
+:root .workflow-number, :root .home #demos ol.demo-details li::before { background: #242424; color: #C6E474; border-color: #242424; }
 
 /* Primary demo action follows the lime CTA treatment. */
-:root .demo-request-form button { background: #C9F879; color: #0B0B0B; border-color: #C9F879; }
+:root .demo-request-form button { background: #C6E474; color: #0B0B0B; border-color: #C6E474; }
 
 /* Give the main brand promise more presence at every screen size. */
 .home .hero-copy h1 { font-size: clamp(2.75rem, 5.6vw, 5rem); line-height: 1.04; }
 
 /* Numbered steps: lime circles with dark numerals. */
-:root .workflow-number, :root .home #demos ol.demo-details li::before { background: #C9F879; color: #0B0B0B; border: 1px solid #242424; }
+:root .workflow-number, :root .home #demos ol.demo-details li::before { background: #C6E474; color: #0B0B0B; border: 1px solid #242424; }
 
-/* Selected type direction: Urbanist across the website. */
+/* App typography: Urbanist headings and wordmarks; Inter reading and controls. */
 @font-face { font-family: Urbanist; src: url('img/brand/Urbanist-variable.ttf') format('truetype'); font-weight: 100 900; font-style: normal; font-display: swap; }
-:root body, :root body :is(h1,h2,h3,h4,h5,h6,input,textarea,select,button,.inform-wordmark,.inline-wordmark), :root .home #demos .tracking-heading { font-family: Urbanist, sans-serif; }
-
-/* Urbanist display and actions paired with Manrope reading text. */
-:root body, :root body :is(input,textarea,select,label) { font-family: Manrope, sans-serif; }
+@font-face { font-family: Inter; src: url('img/brand/Inter-variable.ttf') format('truetype'); font-weight: 100 900; font-style: normal; font-display: swap; }
+:root { --font-body: Inter, sans-serif; --font-heading: Urbanist, sans-serif; }
+:root body, :root body :is(input,textarea,select,label,button,.btn) { font-family: var(--font-body); }
+:root body :is(h1,h2,h3,h4,h5,h6,.inform-wordmark,.inline-wordmark), :root .home #demos .tracking-heading { font-family: var(--font-heading); }
 :root .home #demos .tracking-heading { font-weight: 700; }
 
 /* Logo and navigation share one centered row; copyright sits below. */
@@ -1673,8 +1673,4 @@ body > header, body > footer, .updates-dialog { --accent-lo: #242424; }
 @media (max-width: 600px) {
  :root .foot nav, :root .foot > .footer-copyright { margin-left: 0; text-align: left; }
 }
-
-/* Compact body-type preview, retaining Urbanist display typography. */
-@font-face { font-family: Roboto; src: url('img/brand/Roboto-variable.ttf') format('truetype'); font-weight: 100 900; font-style: normal; font-display: swap; }
-:root body, :root body :is(input,textarea,select,label) { font-family: Roboto, sans-serif; }
 
