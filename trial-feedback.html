@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>INFORM trial feedback</title>
+  <meta name="description" content="Tell the INFORM team about your Coach trial in a short, private survey.">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#0B0B0B">
+  <link rel="canonical" href="https://informmotion.com/trial-feedback.html">
+  <link rel="icon" href="img/brand/favicon-32.png?v=white-oval-2" type="image/png" sizes="32x32">
+  <link rel="icon" href="img/brand/favicon.svg?v=white-oval-2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/brand/apple-touch-icon.png?v=white-oval-1">
+  <link rel="stylesheet" href="style.css?v=app-brand-20261117">
+  <link rel="stylesheet" href="trial-feedback.css">
+  <script src="trial-feedback.js" defer></script>
+</head>
+<body class="trial-feedback-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="/" aria-label="INFORM home"><img class="brand-logo" src="/img/brand/logo-horizontal-light.svg?v=white-oval-1" alt="INFORM" width="190" height="46"></a>
+      <a class="survey-support" href="support.html">Support &amp; FAQ</a>
+    </div>
+  </header>
+
+  <main id="main" class="wrap survey-page">
+    <div class="survey-intro">
+      <h1>How was your <i>INFORM</i> trial?</h1>
+      <p>Tell us what helped and what we could do better. It takes about a minute. Skip any question.</p>
+    </div>
+    <div class="survey-layout">
+      <div class="survey-panel">
+        <form id="trial-survey" method="post" data-endpoint="https://inform-email-updates.email-updates.workers.dev/trial-feedback">
+          <fieldset id="survey-fields" class="survey-fields">
+            <fieldset class="survey-options">
+              <legend>What did you use <i>INFORM</i> for?</legend>
+              <p class="survey-hint">Select all that apply.</p>
+              <label><input type="checkbox" name="uses" value="practice"> Reviewing my own practice</label>
+              <label><input type="checkbox" name="uses" value="coaching"> Coaching or teaching</label>
+              <label><input type="checkbox" name="uses" value="getting_feedback"> Getting feedback on my movement</label>
+            </fieldset>
+
+            <fieldset class="survey-options">
+              <legend>How easy was <i>INFORM</i> to use?</legend>
+              <label><input type="radio" name="ease" value="confusing"> Confusing</label>
+              <label><input type="radio" name="ease" value="manageable"> Manageable</label>
+              <label><input type="radio" name="ease" value="easy"> Easy to use</label>
+            </fieldset>
+
+            <fieldset class="survey-options">
+              <legend>Did <i>INFORM</i> have the features you needed?</legend>
+              <label><input type="radio" name="features" value="missing"> It was missing features I needed</label>
+              <label><input type="radio" name="features" value="basics"> It covered the basics</label>
+              <label><input type="radio" name="features" value="everything"> It had everything I needed</label>
+            </fieldset>
+
+            <fieldset class="survey-options">
+              <legend>Which <i>INFORM</i> tools did you use?</legend>
+              <p class="survey-hint">Select all that apply.</p>
+              <label><input type="checkbox" name="tools" value="analysis"> Video analysis (slow motion, drawing, angles)</label>
+              <label><input type="checkbox" name="tools" value="comparison"> Side-by-side video comparison</label>
+              <label><input type="checkbox" name="tools" value="tracking"> Motion tracking</label>
+              <label><input type="checkbox" name="tools" value="sharing_feedback"> Recording or sharing feedback</label>
+              <label><input type="checkbox" name="tools" value="spaces_classes"> Shared Spaces or classes</label>
+            </fieldset>
+
+            <div class="survey-answer">
+              <label for="improve">What’s one thing we could make easier or better?</label>
+              <textarea id="improve" name="improve" rows="2" maxlength="750"></textarea>
+            </div>
+            <div class="survey-answer">
+              <label for="add">What would you like to be able to do in <i>INFORM</i> that you can’t do today?</label>
+              <textarea id="add" name="add" rows="2" maxlength="750"></textarea>
+            </div>
+
+            <fieldset id="survey-follow-up" class="survey-options" hidden disabled aria-describedby="survey-follow-up-hint">
+              <legend>May we send a follow-up email about how <i>INFORM</i> can be customized for your business or organization?</legend>
+              <p id="survey-follow-up-hint" class="survey-hint">If you say yes, we’ll reply using the address we sent your trial email to.</p>
+              <label><input type="radio" name="followUp" value="yes"> Yes, email me</label>
+              <label><input type="radio" name="followUp" value="no"> No thanks</label>
+            </fieldset>
+
+            <div hidden>
+              <label for="website">Leave this field empty</label>
+              <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+          </fieldset>
+
+          <p class="survey-privacy">Your answers go to the <i>INFORM</i> team by email through Resend. Please leave personal details out of your written answers. <a href="privacy.html">Privacy policy</a></p>
+          <button class="btn" type="submit" disabled>Send feedback</button>
+          <p id="survey-status" class="survey-status" role="status"></p>
+          <noscript><p>To share feedback without JavaScript, <a href="support.html">contact us</a>.</p></noscript>
+        </form>
+
+        <div id="survey-thanks" hidden>
+          <h2 tabindex="-1">Thanks for sharing your feedback.</h2>
+          <p>Your answers were sent to the <i>INFORM</i> team.</p>
+        </div>
+      </div>
+
+      <aside class="survey-panel survey-review" aria-labelledby="review-heading">
+        <h2 id="review-heading">Leave a public review</h2>
+        <p>If you’d like to share your experience in the app store, choose the store you use.</p>
+        <a class="btn btn-ghost" href="https://apps.apple.com/app/id6797707923?action=write-review" target="_blank" rel="noopener noreferrer">Review on the App Store<span class="survey-visually-hidden"> (opens in a new tab)</span></a>
+        <a class="btn btn-ghost" href="https://play.google.com/store/apps/details?id=dev.sericson.inform" target="_blank" rel="noopener noreferrer">Review on Google Play<span class="survey-visually-hidden"> (opens in a new tab)</span></a>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>
