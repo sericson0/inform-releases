@@ -19,10 +19,7 @@ a, button, summary { -webkit-tap-highlight-color: transparent; }
 .skip:focus { top: 16px; }
 .brand-bar, main, footer { width: min(880px, calc(100% - 48px)); margin-inline: auto; }
 .brand-bar { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-block: 28px; }
-.brand { display: flex; align-items: center; gap: 12px; font-size: 25px; font-weight: 750; letter-spacing: -.8px; }
-.brand img { border-radius: 10px; }
-.brand:hover { text-decoration: none; }
-.accent { color: var(--accent); }
+.brand img { display: block; width: clamp(120px, 35vw, 176px); height: auto; }
 .help-link { font-size: 14px; color: var(--muted); padding-block: 12px; }
 .intro { max-width: 680px; margin: 44px 0 32px; }
 .eyebrow { margin: 0 0 12px; color: var(--accent); font-size: 13px; font-weight: 650; letter-spacing: 1.4px; text-transform: uppercase; }
