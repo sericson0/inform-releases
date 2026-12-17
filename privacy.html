@@ -51,7 +51,7 @@
 <p class="crumb"><a href="/">&larr; Back to home</a></p>
 
 <h1>INFORM — Privacy Policy</h1>
-<p class="sub">Last updated: 14 December 2026</p>
+<p class="sub">Last updated: 17 December 2026</p>
 
 <p>INFORM is a motion-analysis app for dance and sports. It films, slows down,
 tracks, annotates, measures and compares video.</p>
@@ -62,7 +62,7 @@ those features to our service providers.</strong> Videos, photos, drawings and
 notes are not uploaded just because you open or analyze them. They leave the
 device when you choose a cloud backup, upload or sharing action, or use a service
 described below. Optional mobile usage analytics helps us improve INFORM and can
-be switched off. INFORM does not place its own advertising or sell your personal
+be switched off. <a href="#diagnostics">Crash reports</a> require a separate opt-in. INFORM does not place its own advertising or sell your personal
 data. Embedded YouTube content may display advertising under Google's policies.</p>
 
 <p>This policy covers the current app's data flows. Features and service
@@ -180,6 +180,29 @@ Turning sharing off stops future Analytics collection; it does not erase data
 already sent. Analytics retention depends on the service's retention settings.
 For a question or request about data already collected, contact us below.</p>
 
+<h2 id="diagnostics">Crash and performance reports (optional)</h2>
+
+<p>On supported versions of iOS and Android, you can turn on <strong>Share crash
+reports</strong> under Account → Manage account. This setting is off by default
+on each device and is separate from usage analytics and email updates.</p>
+
+<p>If you opt in, INFORM uses Google’s Firebase Crashlytics to identify crashes,
+app freezes and other errors, including problems saving your work. Reports
+can include stack traces, error categories, the operation that failed, the type
+of media being saved, app state, response times, device model, app and operating
+system versions, and identifiers for the app installation. If you also enable
+usage analytics, reports may include recent app events leading up to a crash.
+INFORM does not attach your videos, notes or account email to these reports.
+We use this information to measure how many installations are affected, diagnose
+problems and improve reliability.</p>
+
+<p>You can turn off <strong>Share crash reports</strong> at any time to stop
+future sharing. This does not erase reports already sent.
+<a href="https://firebase.google.com/support/privacy">Google’s Firebase retention
+policy</a> explains that Crashlytics keeps crash stack traces and associated
+identifiers for 90 days before it starts removing them from live and backup
+systems.</p>
+
 <h2 id="notifications-billing">Notifications and payments</h2>
 
 <p>Where available, class and shared-space notifications use Firebase Cloud Messaging and, on iOS,
@@ -237,7 +260,7 @@ are separate actions; <a href="#delete-account">see the deletion steps below</a>
 <h2>When information leaves your device</h2>
 
 <p>In addition to accounts, cloud features, notifications, billing and enabled
-Analytics described above, the app uses the following network services. Account
+Analytics and diagnostics described above, the app uses the following network services. Account
 and class information can refresh automatically while those features are in use.</p>
 
 <table>
@@ -375,7 +398,7 @@ optional answers are sent when you choose to subscribe.</p>
     <tr><td>Camera</td><td>Filming a session in the app. Video is first written to your device; you can later choose to share or upload it.</td></tr>
     <tr><td>Microphone</td><td>Sound on videos you film, voice notes, feedback recordings and dictation. Dictation can send audio to the recognition provider; recorded audio can also be included in content you choose to upload or share.</td></tr>
     <tr><td>Videos / media access<br><em>(Android)</em></td><td>Browsing and repeatedly opening phone videos for analysis and comparison. Depending on your Android version and choice, access can cover all videos, selected videos or be denied. Older Android versions use storage permission for this video access. Browsing takes place on your device and does not upload the catalogue or its videos.</td></tr>
-    <tr><td>Internet</td><td>Accounts, class/shared content, cloud backups, notifications, enabled Analytics, billing, YouTube playback, support links, email signup, model downloads and update checks described above.</td></tr>
+    <tr><td>Internet</td><td>Accounts, class/shared content, cloud backups, notifications, enabled Analytics and diagnostics, billing, YouTube playback, support links, email signup, model downloads and update checks described above.</td></tr>
     <tr><td>Notifications<br><em>(where available)</em></td><td>Optional class and shared-space updates delivered to your device. You can change permission in device settings.</td></tr>
     <tr><td>Record the screen</td><td>"Record feedback", which captures the screen and your voice into a video on your device. Your phone asks its own separate question every time a recording starts, and nothing is captured until you accept it. You can then choose to save, share or upload the result.</td></tr>
     <tr><td>Vibration</td><td>Small haptic taps when stepping a frame or setting a loop marker.</td></tr>
@@ -489,6 +512,7 @@ files and copies in other apps or galleries are unaffected by cloud deletion.</p
   <li><strong>Stop usage analytics</strong> — turn off <strong>Help improve INFORM</strong>
   under Account → Manage account on each device. This controls future optional Analytics,
   independently of cloud services and email updates.</li>
+  <li><strong>Stop crash reporting</strong> — turn off <strong>Share crash reports</strong> under Account → Manage account on each device.</li>
   <li><strong>Leave the email list</strong> — use the unsubscribe link in any
   update, or email the address below.</li>
 </ul>
