@@ -1,49 +1,62 @@
-/* Respect motion preferences and pause the hero preview when it leaves view.
-   Tap/click the video or use Enter/Space to toggle playback; native controls remain without JavaScript. */
 (() => {
-  const video = document.querySelector('[data-motion-preview]');
-  if (!video) return;
-  video.controls = false;
-  video.setAttribute("role", "button");
-  video.setAttribute("tabindex", "0");
-  const updateLabel = () => video.setAttribute("aria-label", video.paused
-    ? "Play INFORM video preview" : "Pause INFORM video preview");
-  const togglePlayback = () => {
-    if (video.paused) video.play().catch(() => {});
-    else video.pause();
-  };
-  video.addEventListener("click", togglePlayback);
-  video.addEventListener("keydown", (event) => {
-    if (event.key === " " || event.key === "Enter") {
-      event.preventDefault();
-      togglePlayback();
-    }
-  });
-  video.addEventListener("play", updateLabel);
-  video.addEventListener("pause", updateLabel);
-  updateLabel();
-  if (!("IntersectionObserver" in window)) return;
-  const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const preview = document.querySelector('[data-motion-preview]');
+  const toggle = document.querySelector('.preview-toggle');
+  const film = document.querySelector('.promo-dialog');
+  const player = film.querySelector('video');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  let enabled = !motion.matches && !navigator.connection?.saveData;
   let visible = false;
-  let userPaused = false;
-  let programmaticPause = false;
-  const sync = () => {
-    if (visible && !document.hidden && !motion.matches && !userPaused) {
-      video.play().catch(() => {});
-    } else if (!video.paused) {
-      programmaticPause = true;
-      video.pause();
+
+  function sync() {
+    if (enabled && visible && !document.hidden && !film.open) {
+      preview.play().catch(() => {}); // Autoplay can be blocked in low power mode.
+    } else {
+      preview.pause();
     }
-  };
-  video.addEventListener('pause', () => {
-    if (programmaticPause) programmaticPause = false;
-    else userPaused = true;
-  });
-  video.addEventListener('play', () => { userPaused = false; });
-  new IntersectionObserver(([entry]) => {
-    visible = entry.isIntersecting;
+  }
+
+  function updateButton() {
+    toggle.classList.toggle('playing', !preview.paused);
+    toggle.setAttribute('aria-label', preview.paused ? 'Play preview' : 'Pause preview');
+  }
+  toggle.hidden = false;
+  toggle.addEventListener('click', () => {
+    enabled = preview.paused;
     sync();
-  }, { threshold: 0.2 }).observe(video);
-  motion.addEventListener('change', sync);
+  });
+  preview.addEventListener('play', updateButton);
+  preview.addEventListener('pause', updateButton);
   document.addEventListener('visibilitychange', sync);
+  motion.addEventListener('change', () => {
+    if (motion.matches) enabled = false;
+    sync();
+  });
+
+  if (film.showModal) {
+    document.querySelector('.watch-film').addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      film.showModal();
+      sync();
+      player.play().catch(() => {}); // Native controls remain available.
+    });
+    film.addEventListener('click', event => {
+      if (event.target === film) film.close();
+    });
+    film.addEventListener('close', () => {
+      player.pause();
+      player.currentTime = 0;
+      sync();
+    });
+  }
+
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([entry]) => {
+      visible = entry.intersectionRatio >= 0.15;
+      sync();
+    }, {threshold: 0.15}).observe(preview);
+  } else {
+    visible = true;
+    sync();
+  }
 })();
