@@ -59,6 +59,7 @@
       if (!response.ok) throw new Error(response.status === 429 ? 'Please wait a minute before trying again. Your message is still here.' : 'Could not confirm sending. Your message is still here; please try again.');
       const result = await response.json();
       if (result.status !== 'sent') throw new Error('Could not confirm sending. Please try again.');
+      form.dispatchEvent(new Event('inform:demo-sent', { bubbles: true }));
       const heading = document.createElement('h3');
       heading.textContent = 'Your inquiry has been sent';
       const detail = document.createElement('p');
@@ -67,6 +68,7 @@
       form.setAttribute('tabindex', '-1');
       form.focus();
     } catch (error) {
+      form.dispatchEvent(new Event('inform:demo-error', { bubbles: true }));
       status.textContent = error.name === 'TimeoutError' || error.name === 'TypeError'
         ? 'Could not confirm sending. Your message is still here; please try again.'
         : error.message;

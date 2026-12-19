@@ -86,6 +86,11 @@
     throw new Error("Could not confirm signup. Please try again.");
   };
 
+  // Only publish the server outcome, never the address or submitted profile.
+  function reportSignup(form, result) {
+    form.dispatchEvent(new CustomEvent("inform:signup", { bubbles: true, detail: result }));
+  }
+
   const desktopForm = document.querySelector("[data-desktop-signup]");
   if (desktopForm) {
     const desktopEmail = desktopForm.querySelector('input[name="email"]');
@@ -111,6 +116,7 @@
       desktopButton.disabled = true;
       try {
         const result = await subscribe(address);
+        reportSignup(desktopForm, result);
         store.set(CHOICE_KEY, "accepted");
         desktopSuccess.innerHTML = result === "confirmation_required"
           ? "Check your inbox to confirm your email address."
@@ -118,6 +124,7 @@
         desktopSuccess.hidden = false;
         desktopEmail.disabled = true;
       } catch (err) {
+        reportSignup(desktopForm, "error");
         desktopError.textContent = err && err.message ? err.message : "Could not finish signup. Please try again.";
         desktopError.hidden = false;
         desktopButton.disabled = false;
@@ -138,7 +145,7 @@
   dialog.innerHTML = [
     '<button class="updates-close" type="button" aria-label="Maybe later" data-updates-later>&times;</button>',
     '<svg class="updates-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>',
-    '<form class="updates-form" novalidate data-updates-form>',
+    '<form class="updates-form" data-clarity-mask="true" novalidate data-updates-form>',
     '  <h2 id="updates-title" tabindex="-1">Keep up with <i>INFORM</i></h2>',
     '  <p id="updates-copy" class="updates-copy">Occasional emails about new developments.</p>',
     '  <label class="updates-label" for="updates-email">Email address</label>',
@@ -238,6 +245,7 @@
         uses, sportActivity: sport.value.trim().slice(0, SPORT_MAX)
       });
       store.set(CHOICE_KEY, "accepted");
+      reportSignup(form, result);
       const confirm = result === "confirmation_required";
       doneTitle.textContent = confirm ? "Check your inbox" : "You’re on the list";
       doneCopy.innerHTML = confirm
@@ -251,6 +259,7 @@
       dialog.setAttribute("aria-describedby", "updates-done-copy");
       doneTitle.focus({ preventScroll: true });
     } catch (err) {
+      reportSignup(form, "error");
       setBusy(false);
       showError(err && err.message ? err.message : "Could not finish signup. Please try again.");
     }
