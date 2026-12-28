@@ -36,7 +36,7 @@
         y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     })(window, document, "clarity", "script", "zm3qd2ba5f");
 </script>
-<link rel="stylesheet" href="together.css?v=coach-4">
+<link rel="stylesheet" href="together.css?v=notes-5">
 </head>
 <body class="home">
 
@@ -80,26 +80,41 @@
         </figcaption>
       </figure>
     </section>
-    <section id="notes">
-      <div>
-        <small>Notes</small>
-        <h2>“Which part did you mean?”</h2>
+    <section id="notes" aria-labelledby="notes-title">
+      <div><small>Notes</small><h2 id="notes-title">“Which part did you mean?”</h2></div>
+      <div class="notes-intro">
         <p>The clip is in your camera roll. The answer is buried in a voice message.</p>
         <p>In INFORM, a question and its replies stay with the video. Tap a timestamp to see the exact moment you’re talking about.</p>
       </div>
-      <div class="thread" role="group" aria-label="Sample conversations">
-        <details name="conversation" open>
-          <summary>Teacher and student · Ballet</summary>
-        <p><strong>Maya　·　0:17.5</strong>Is this where my hip starts to lift?</p>
-        <p><strong>Elena　·　Teacher</strong>A little earlier. Watch your waistband as your foot passes your knee. Try stopping a bit lower.</p>
-        <p><strong>Maya</strong>Now I see it. Let’s compare the two side by side.</p>
-        </details>
-        <details name="conversation">
-          <summary>Practice partners · Tango</summary>
-          <p><strong>Julia · 0:08.2</strong>Are we both hearing the pause here? I feel like I’m rushing the turn.</p>
-          <p><strong>Leo · 0:07.9</strong>I hear it too. Look at my chest just before that beat. I’m already leading the next step.</p>
-          <p><strong>Julia</strong>Let’s hold it until the piano comes back in. I’ll film the next one.</p>
-        </details>
+      <div class="note-examples" role="group" aria-label="Sample conversations">
+        <article class="note-chat" aria-labelledby="chat-0">
+          <h3 id="chat-0">Teacher and student <span>Ballet</span></h3>
+          <ol>
+            <li><span class="note-avatar" aria-hidden="true">M</span>
+              <div><strong>Maya</strong> <span class="note-moment">0:17.5</span><p>Is this where my hip starts to lift?</p></div>
+            </li>
+            <li><span class="note-avatar" aria-hidden="true">E</span>
+              <div><strong>Elena</strong> <span class="note-role">Teacher</span><p>A little earlier. Watch your waistband as your foot passes your knee. Try stopping a bit lower.</p></div>
+            </li>
+            <li><span class="note-avatar" aria-hidden="true">M</span>
+              <div><strong>Maya</strong><p>Now I see it. Let’s compare the two side by side.</p></div>
+            </li>
+          </ol>
+        </article>
+        <article class="note-chat" aria-labelledby="chat-1">
+          <h3 id="chat-1">Practice partners <span>Tango</span></h3>
+          <ol>
+            <li><span class="note-avatar" aria-hidden="true">J</span>
+              <div><strong>Julia</strong> <span class="note-moment">0:08.2</span><p>Are we both hearing the pause here? I feel like I’m rushing the turn.</p></div>
+            </li>
+            <li><span class="note-avatar" aria-hidden="true">L</span>
+              <div><strong>Leo</strong> <span class="note-moment">0:07.9</span><p>I hear it too. Look at my chest just before that beat. I’m already leading the next step.</p></div>
+            </li>
+            <li><span class="note-avatar" aria-hidden="true">J</span>
+              <div><strong>Julia</strong><p>Let’s hold it until the piano comes back in. I’ll film the next one.</p></div>
+            </li>
+          </ol>
+        </article>
       </div>
     </section>
     <section id="features">
