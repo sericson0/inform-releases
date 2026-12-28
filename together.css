@@ -92,9 +92,9 @@ body.home { --bg: #131513; --accent: #d0ed89; }
 .notes-intro p { margin: 0; }
 .notes-intro p + p { margin-top: 12px; }
 .note-examples { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 20px; }
-.note-chat { background: #1d211e; border: 1px solid var(--line); border-radius: 18px; overflow: hidden; }
-.note-chat h3 { display:flex; align-items:center; justify-content:space-between; gap:8px; margin:0; padding:18px clamp(16px,2.2vw,28px); font:600 clamp(17px,1.6vw,20px)/1.3 Inter,sans-serif; letter-spacing:-.025em; border-bottom:1px solid var(--line); }
-.note-chat h3 span, .note-role { font: 400 13px/1.4 Inter,sans-serif; letter-spacing:0; color:#b8bfb8; }
+.note-chat { background: #2c312e; border: 1px solid #505851; border-radius: 18px; overflow: hidden; }
+.note-chat h3 { background: #222723; display:flex; align-items:center; justify-content:space-between; gap:8px; margin:0; padding:18px clamp(16px,2.2vw,28px); font:600 clamp(17px,1.6vw,20px)/1.3 Inter,sans-serif; letter-spacing:-.025em; border-bottom:1px solid #485049; }
+.note-chat h3 span, .note-role { font: 400 13px/1.4 Inter,sans-serif; letter-spacing:0; color:#cbd2cb; }
 .note-chat ol { margin:0; padding:clamp(16px,2.2vw,28px); list-style:none; display:grid; gap:20px; }
 .note-chat li { display:grid; grid-template-columns:34px 1fr; gap:12px; font:15px/1.45 Inter,sans-serif; }
 .note-avatar {
@@ -108,9 +108,9 @@ body.home { --bg: #131513; --accent: #d0ed89; }
 .avatar-elena { background-position: right top; }
 .avatar-julia { background-position: left bottom; }
 .avatar-leo { background-position: right bottom; }
-.note-chat li p { margin:3px 0 0; color:#e1e4df; font:inherit; }
+.note-chat li p { margin:3px 0 0; color:#f4f6f1; font:inherit; }
 .note-role, .note-moment { margin-left:5px; }
-.note-moment { display:inline-flex; align-items:center; gap:5px; color:var(--accent); background:#d0ed8914; border-radius:6px; padding:2px 7px; font:600 13px/1.35 Inter,sans-serif; }
+.note-moment { display:inline-flex; align-items:center; gap:5px; color:var(--accent); background:#1c281b; border-radius:6px; padding:2px 7px; font:600 13px/1.35 Inter,sans-serif; }
 .note-moment::before { content:""; border-left:6px solid currentColor; border-top:4px solid transparent; border-bottom:4px solid transparent; }
 @media (max-width:760px) { .note-examples { grid-template-columns:minmax(0,1fr); gap:16px; } }
 
