@@ -58,7 +58,7 @@ body.home { --bg: #131513; --accent: #d0ed89; }
 .together .light { background: #f3f2e9; color: #1c231a; padding: 7%; border-radius: 20px; }
 .light p, .light small, .light summary::after { color: #36462c; }
 .light .btn { background: #192017; color: white; margin-top: 14px; }
-.together .screen { max-width: min(90%, 228px); margin: auto; }
+.together .screen { width: 100%; max-width: min(90%, 228px); margin: auto; }
 .together #plans { align-items: start; }
 #plans h2 { margin-top: 0; }
 @media (max-width: 760px) {
@@ -85,3 +85,14 @@ body.home { --bg: #131513; --accent: #d0ed89; }
 .founder-copy .founder-profile .founder-signoff { margin:0; line-height:1.4; }
 .founder-profile .founder-signoff span { display:block; margin-top:4px; text-wrap:pretty; }
 
+
+.coach-demo { position: relative; }
+.coach-demo > img { display: block; width: 100%; height: auto; border-radius: inherit; }
+.coach-demo > .coach-video {
+  position: absolute;
+  left: 74%;
+  top: 32.03%;
+  width: 27.8%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+}
