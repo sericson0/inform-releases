@@ -36,7 +36,7 @@
         y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     })(window, document, "clarity", "script", "zm3qd2ba5f");
 </script>
-<link rel="stylesheet" href="together.css?v=1">
+<link rel="stylesheet" href="together.css?v=2">
 </head>
 <body class="home">
 
@@ -70,7 +70,6 @@
           <a id="google_hero" class="badge badge-google" href="https://play.google.com/store/apps/details?id=dev.sericson.inform&amp;utm_source=informmotion.com&amp;utm_medium=site&amp;utm_campaign=hero">
             <img src="img/badge-google-play.png" alt="Get it on Google Play" width="646" height="250"></a>
         </div>
-        <aside>No account needed to review your own clips.</aside>
       </div>
       <figure>
         <img fetchpriority="high" src="img/iphone/ballet.webp" alt="A dancer at the barre with a 144-degree angle marked on her video">
@@ -88,26 +87,47 @@
         <p>The clip is in your camera roll. The answer is buried in a voice message.</p>
         <p>In INFORM, a question and its replies stay with the video. Tap a timestamp to see the exact moment you’re talking about.</p>
       </div>
-      <div class="thread" role="group" aria-label="Sample conversation">
+      <div class="thread" role="group" aria-label="Sample conversations">
+        <details name="conversation" open>
+          <summary>Teacher and student · Ballet</summary>
         <p><strong>Maya　·　0:17.5</strong>Is this where my hip starts to lift?</p>
         <p><strong>Elena　·　Teacher</strong>A little earlier. Watch your waistband as your foot passes your knee. Try stopping a bit lower.</p>
         <p><strong>Maya</strong>Now I see it. Let’s compare the two side by side.</p>
+        </details>
+        <details name="conversation">
+          <summary>Practice partners · Tango</summary>
+          <p><strong>Julia · 0:08.2</strong>Are we both hearing the pause here? I feel like I’m rushing the turn.</p>
+          <p><strong>Leo · 0:07.9</strong>I hear it too. Look at my chest just before that beat. I’m already leading the next step.</p>
+          <p><strong>Julia</strong>Let’s hold it until the piano comes back in. I’ll film the next one.</p>
+        </details>
       </div>
     </section>
     <section id="features">
       <div>
         <small>Inside INFORM</small>
         <h2 id="feature-title">Take a closer look.</h2>
-        <details name="tool" open>
-          <summary>Compare two attempts</summary>
-          <div class="example">
-            <img loading="lazy" src="img/iphone/boxing.webp" alt="Two synchronized attempts with a blue circle highlighting the boxer's guard">
-            <div>
-              <p>Does your guard drop when you punch? Sync two clips at impact, then step back frame by frame to spot the difference.</p>
-              <small>Free</small>
-            </div>
-          </div>
-        </details>
+      </div>
+      <div class="highlights">
+        <article>
+          <img loading="lazy" src="img/iphone/boxing.webp" alt="Two synchronized attempts with a blue circle highlighting the boxer's guard">
+          <h3>Compare two attempts</h3>
+          <p>When does your guard drop? Sync two punches at impact, then step back frame by frame. Loop the exchange to see what changed.</p>
+          <small>Free</small>
+        </article>
+        <article>
+          <img loading="lazy" src="img/iphone/notes.webp" alt="Two climbing notes linked to 35.6 seconds in the same video">
+          <h3>Pin a note to a frame</h3>
+          <p>“Push with toes.” A climber records a cue at 35.6 seconds. At the wall the next day, one tap brings up the exact foothold.</p>
+          <small>Free</small>
+        </article>
+        <article>
+          <img loading="lazy" src="img/iphone/dance.webp" alt="Joint angles over a dancer in motion">
+          <h3>Track movement</h3>
+          <p>Watch how your knees move as you rise from a plié. Follow the angles on both sides to see when one leg starts to straighten before the other.</p>
+          <small>Paid tracking</small>
+        </article>
+      </div>
+      <div class="more-tools">
         <details name="tool">
           <summary>Draw and measure</summary>
           <div class="example">
@@ -115,26 +135,6 @@
             <div>
               <p>When does your hip start to lift? Pause at full extension, mark the angle and step back a few frames to see where your alignment changes.</p>
               <small>Free</small>
-            </div>
-          </div>
-        </details>
-        <details name="tool">
-          <summary>Leave a note on a frame</summary>
-          <div class="example">
-            <img loading="lazy" src="img/iphone/notes.webp" alt="Two climbing notes linked to 35.6 seconds in the same video">
-            <div>
-              <p>At 35.6 seconds, a climber leaves a reminder. “Push with toes.” Record a voice note or type a cue, then tap its timestamp to revisit that foothold.</p>
-              <small>Free</small>
-            </div>
-          </div>
-        </details>
-        <details name="tool">
-          <summary>Track movement</summary>
-          <div class="example">
-            <img loading="lazy" src="img/iphone/dance.webp" alt="Joint angles over a dancer in motion">
-            <div>
-              <p>How do your knees move as you rise from a plié? Follow joint angles through the sequence and compare the two sides.</p>
-              <small>Paid tracking</small>
             </div>
           </div>
         </details>
@@ -188,19 +188,17 @@
     <div class="portrait" id="testimonials">
       <img loading="lazy" alt="Gianpiero Galdi" src="gianpiero.jpg">
       <div>
-        <blockquote>“Being a choreographer and movement teacher, I had to find in a bunch of other apps the tools that are all conveniently present here.”</blockquote>
-        <aside>Gianpiero Galdi · Tango dancer and teacher</aside>
+        <blockquote>“Being a choreographer and movement teacher, I had to find in a bunch of other apps the tools that are all conveniently present here. Can't recommend it more!”</blockquote>
+        <aside><strong>Gianpiero Galdi</strong><br>Internationally renowned tango teacher and coach</aside>
       </div>
     </div>
     <section id="coaches" class="light">
       <div>
         <small>For coaches</small>
-        <h2 id="tracking-title">Teach from anywhere.</h2>
-        <p>A couple in Brooklyn sends their rehearsal to a teacher in Buenos Aires. She draws on the video and talks them through the turn. They replay it at their next practice.</p>
-        <details>
-          <summary>Offer paid video lessons</summary>
-          <p>Start with one assessment, a workshop follow-up or a monthly series of reviews. Set your own price and collect payment directly. Students join your Shared Space for free.</p>
-        </details>
+        <h2 id="tracking-title">Offer paid video lessons.</h2>
+        <p>Teach students anywhere, even when your schedules don’t line up.</p>
+        <p>A golfer sends you a swing from the range. Draw a line along their back, slow down the swing and talk them through the moment their posture changes.</p>
+        <p>Sell a single swing analysis or offer a monthly package with a review each week. You set the price and collect payment directly. Students join your Shared Space for free.</p>
         <div class="links">
           <a class="btn" href="#demo" data-inquiry-path="coaching">Request a coaching demo →</a>
         </div>
