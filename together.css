@@ -34,11 +34,11 @@ body.home { --bg: #131513; --accent: #d0ed89; }
 
 .together #features { display: block; }
 .highlights { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 5%; margin: 48px 0; }
-.highlights img, .together .screen, .example img {
+.highlights :is(img, .lift-preview), .together .screen, .example img {
   border-radius: 20px;
   outline: 3px solid #353a34;
 }
-.highlights img { width: min(75%, 216px); margin: 0 auto 32px; }
+.highlights :is(img, .lift-preview) { width: min(75%, 216px); margin: 0 auto 32px; }
 .highlights h3 { font: 500 clamp(21px, 2vw, 26px)/1.2 Inter, sans-serif; margin: 0; }
 .highlights p { font-size: 16px; }
 .example { display: flex; align-items: center; gap: 6%; margin: 20px auto; max-width: 690px; }
@@ -60,7 +60,7 @@ body.home { --bg: #131513; --accent: #d0ed89; }
   .together figure { height: min(115vw, 590px); }
   .highlights { grid-template-columns: 1fr; gap: 40px; margin: 32px 0; }
   .highlights article { display: grid; grid-template-columns: 32% 1fr; column-gap: 6%; align-content: center; }
-  .highlights img { width: 100%; max-width: 155px; grid-row: 1 / 4; margin: auto; border-radius: 12px; }
+  .highlights :is(img, .lift-preview) { width: 100%; max-width: 155px; grid-row: 1 / 4; margin: auto; border-radius: 12px; }
   .highlights h3 { align-self: end; }
   .highlights p { margin: 10px 0; font-size: 15px; }
   .highlights small { font-size: 10px; }
@@ -125,3 +125,5 @@ body.home { --bg: #131513; --accent: #d0ed89; }
   font: 600 13px/1.4 Inter, sans-serif;
 }
 .note-format svg { flex: none; }
+
+.highlights .lift-preview { display: block; height: auto; overflow: hidden; }
