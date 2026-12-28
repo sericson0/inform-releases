@@ -8,7 +8,7 @@
     if (!form.querySelector('[data-inquiry-form-title]')) return;
     const platform = interest.value === 'platform';
     form.querySelector('[data-inquiry-form-title]').textContent = platform ? 'Discuss a platform integration' : 'Request a coaching demo';
-    form.querySelector('[data-inquiry-submit]').textContent = 'Request a call';
+    form.querySelector('[data-inquiry-submit]').textContent = interest.value === 'platform' ? 'Request a call' : 'Request a demo →';
     focus.placeholder = platform ? 'Tell us about your platform and the tools you need.' : 'Tell us about your coaching and what you’d like to see.';
     const lines = platform
       ? ['Discuss your existing dashboard and user workflow.', 'Explore the analysis tools and customisation you need.', 'Talk through integration scope and commercial terms.']
@@ -73,8 +73,9 @@
         ? 'Could not confirm sending. Your message is still here; please try again.'
         : error.message;
       fields.forEach(field => { field.disabled = false; });
-      button.textContent = 'Request a call';
+      button.textContent = interest.value === 'platform' ? 'Request a call' : 'Request a demo →';
       sending = false;
     }
   });
 })();
+

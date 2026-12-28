@@ -141,3 +141,74 @@ body.home { --bg: #131513; --accent: #d0ed89; }
 @container (max-width: 290px) {
   #plans summary { column-gap: .3em; }
 }
+
+.training-folder {
+  width: min(100%, 460px);
+  margin: 0 auto;
+  padding: clamp(14px, 2vw, 22px);
+  background: #131513;
+  border: 1px solid #424740;
+  border-radius: 20px;
+  box-shadow: 0 14px 28px #0002;
+}
+.training-folder figcaption, .section-grid .training-folder .shared-label {
+  color: #b3b9ae;
+  font: 600 12px/1.4 var(--body, sans-serif);
+  text-transform: uppercase;
+  letter-spacing: .11em;
+  margin: 0 0 6px;
+}
+.section-grid .training-folder .shared-label { margin-top: 20px; }
+.library-row { display: flex; align-items: center; min-height: 46px; gap: 12px; font-size: clamp(14px, 1.6vw, 16px); font-weight: 500; }
+.library-row + .library-row { border-top: 1px solid #ffffff17; }
+.library-row::before {
+  content: "";
+  width: 23px; height: 19px; flex: none;
+  background: var(--accent);
+  clip-path: polygon(0 6%, 5% 0, 38% 0, 49% 15%, 94% 15%, 100% 22%, 100% 31%, 0 31%, 0 38%, 100% 38%, 100% 92%, 94% 100%, 6% 100%, 0 92%);
+}
+.library-row .member-initial { display: grid; place-items: center; margin-left: auto; width: 27px; height: 27px; flex: none; border-radius: 50%; background: #d0ed89; color: #20251c; font: 600 12px/1 Inter, sans-serif; box-shadow: 0 0 0 2px #131513; }
+.library-row .member-initial + .member-initial { margin-left: -16px; background: #d1dbdf; }
+@media (max-width: 375px) { .library-row .member-initial + .member-initial { margin-left: -11px; } }
+@media (max-width: 375px) { .library-row { gap: 7px; font-size: 13px; } }
+
+/* Keep the lime tracking overlays separate from the photo treatment. */
+.lift-preview image { filter: brightness(.69) saturate(.73) contrast(1.06); }
+
+.home img:is([src$="boxing.webp"], [src$="ballet.webp"], [src$="dance.webp"], [src$="notes.webp"]) {
+  filter: brightness(.94) saturate(.84) sepia(.04);
+}
+.home :is(.note-avatar, .coach-video, img[src*="founders/"], img[src$="gianpiero.jpg"]) {
+  filter: saturate(.82) sepia(.05) brightness(.97);
+}
+
+.home .highlights img[src$="/dance.webp"] { filter: brightness(.8) contrast(1.12) saturate(.78); }
+
+.together .hero-thread { padding: 14px 18px; font-size: 15px; line-height: 1.45; }
+.hero-thread > div + div { margin-top: 5px; }
+.hero-reply > div { display:flex; align-items:center; gap:5px; }
+.hero-thread .hero-reply { color:#bec3ba; font-size:13px; padding-top:5px; }
+.hero-reply strong { color:white; font-size:15px; }
+.hero-reply span { display:flex; gap:3px; }
+.hero-reply i { width:4px; height:4px; background:var(--accent); border-radius:50%; }
+@media (prefers-reduced-motion: no-preference) {
+  .hero-reply i { animation: reply-dot 1.4s ease-in-out infinite; }
+  .hero-reply i:nth-child(2) { animation-delay:.16s; }
+  .hero-reply i:nth-child(3) { animation-delay:.32s; }
+}
+@keyframes reply-dot { 0%, 50%, 100% { opacity:.55; } 25% { opacity:1; transform:translateY(-3px); } }
+
+.demo-attachment { display:flex; align-items:center; gap:12px; margin:9px 0 7px; font-size:14px; font-weight:600; }
+.demo-kind { display:block; color:var(--accent); font-size:12px; margin-bottom:2px; }
+.demo-still { position:relative; width:112px; aspect-ratio:16/9; overflow:hidden; border-radius:8px; background:#171917 url("img/elena-bag.jpg") no-repeat center / cover; }
+.demo-still::before, .demo-still::after { content:""; position:absolute; z-index:1; }
+.demo-still::before { top:50%; left:50%; transform:translate(-50%,-50%); width:21px; height:21px; border-radius:50%; background:#101310db; border:1px solid #ffffff80; }
+.demo-still::after { top:50%; left:50%; transform:translate(-35%,-50%); border-left:7px solid var(--accent); border-block:4.5px solid transparent; }
+.library-row .member-initial:nth-child(3) { background: #ebc9b4; }
+.avatar-jay { background: #353a34 url("img/jay.jpg") center / cover no-repeat; }
+
+.note-chat .note-mention { color: var(--accent); font-weight: 600; }
+.library-row .member-initial:nth-child(4) { background: #d5c9ed; }
+@media (max-width: 400px) {
+  .library-row .member-initial { width: 22px; height: 22px; font-size: 11px; }
+}

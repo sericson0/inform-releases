@@ -36,7 +36,7 @@
         y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     })(window, document, "clarity", "script", "zm3qd2ba5f");
 </script>
-<link rel="stylesheet" href="together.css?v=plans-3">
+<link rel="stylesheet" href="together.css?v=four-1">
 </head>
 <body class="home">
 
@@ -73,10 +73,10 @@
       </div>
       <figure>
         <img fetchpriority="high" src="img/iphone/ballet.webp" alt="A dancer at the barre with a 144-degree angle marked on her video">
-        <figcaption>
-          <small>Sample note</small>
-          <div><b>0:17.5</b> Is this where my hip starts to lift?
-          </div>
+        <figcaption class="hero-thread" aria-label="Sample conversation">
+          <div><strong>You</strong> <span class="note-moment">0:17.5</span></div>
+          <div>Is this where my hip starts to lift?</div>
+          <div class="hero-reply"><strong>Coach</strong><div>typing <span aria-hidden="true"><i></i><i></i><i></i></span></div></div>
         </figcaption>
       </figure>
     </section>
@@ -88,18 +88,21 @@
       </div>
       <div class="note-examples" role="group" aria-label="Sample conversations">
         <article class="note-chat" aria-labelledby="chat-0">
-          <h3 id="chat-0">Coach and student <span>Boxing</span></h3>
+          <h3 id="chat-0">Coach and students <span>Boxing</span></h3>
           <ol>
             <li><span class="note-avatar avatar-maya" aria-hidden="true"></span>
               <div><strong>Maya</strong> <span class="note-moment">0:17.5</span><p>Is this where I drop my guard?</p></div>
             </li>
             <li><span class="note-avatar avatar-elena" aria-hidden="true"></span>
               <div><strong>Elena</strong> <span class="note-role">Coach</span>
-                <div class="note-format"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4m4-8v12m5-15v18m5-14v10m4-8v6"/></svg>Voice note</div>
-                <p>A little earlier. Watch your right glove as you throw the jab. It starts to drift away from your cheek.</p></div>
+                <div class="demo-attachment">
+                  <span class="demo-still" aria-hidden="true"></span>
+                  <span><span class="demo-kind">Video note</span>Watch my demo</span>
+                </div>
+                <p>A little earlier. Your right glove drifts away from your cheek as you jab.</p></div>
             </li>
-            <li><span class="note-avatar avatar-maya" aria-hidden="true"></span>
-              <div><strong>Maya</strong><p>Oh, I felt like it was still up. Can we compare that jab with the next one?</p></div>
+            <li><span class="note-avatar avatar-jay" aria-hidden="true"></span>
+              <div><strong>Jay</strong> <span class="note-moment">0:19.2</span><p><span class="note-mention">@Elena</span>, am I dropping my guard here too?</p></div>
             </li>
           </ol>
         </article>
@@ -111,11 +114,11 @@
             </li>
             <li><span class="note-avatar avatar-leo" aria-hidden="true"></span>
               <div><strong>Leo</strong> <span class="note-moment">0:07.9</span>
-                <div class="note-format"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="14" height="14" rx="3"/><path d="m16 10 6-4v12l-6-4"/></svg>Video note</div>
+                <div class="note-format"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4m4-8v12m5-15v18m5-14v10m4-8v6"/></svg>Voice note – transcript</div>
                 <p>I’m leading the next step too soon. Here’s the turn again, this time with a longer pause.</p></div>
             </li>
             <li><span class="note-avatar avatar-julia" aria-hidden="true"></span>
-              <div><strong>Julia</strong><p>That feels right. Let’s wait for the piano to come back in.</p></div>
+              <div><strong>Julia</strong><p>Cool, let’s try that.</p></div>
             </li>
           </ol>
         </article>
@@ -236,8 +239,8 @@
     </section>
     <section id="plans">
       <div>
-        <h2 id="plans-title">Choose your plan.</h2>
-        <p>Check the app for local prices and availability.</p>
+        <h2 id="plans-title">Start for free.</h2>
+        <p>Choose a plan for practicing on your own, training with a partner or coaching students.</p>
       </div>
       <div>
         <details>
@@ -261,11 +264,19 @@
   </div>
   <section class="values-section" id="privacy" aria-labelledby="library-title">
     <div class="wrap section-grid">
-      <h2 id="library-title">Your training, all in one place.</h2>
       <div>
+        <h2 id="library-title">Your training, all in one place.</h2>
         <p>Organize your videos and side-by-side comparisons in folders by student, session or skill.</p>
         <p>Notes and feedback stay with each clip, so you can pick up right where you left off.</p>
       </div>
+      <figure class="training-folder" aria-label="Example of personal and shared folders">
+        <figcaption>Personal</figcaption>
+        <div class="library-row">Footwork</div>
+        <div class="library-row">Balance &amp; turns</div>
+        <p class="shared-label">Shared</p>
+        <div class="library-row">Partner practice <span class="member-initial" aria-hidden="true">L</span><span class="member-initial" aria-hidden="true">J</span></div>
+        <div class="library-row">Coaching with Elena <span class="member-initial" aria-hidden="true">E</span><span class="member-initial" aria-hidden="true">M</span><span class="member-initial" aria-hidden="true">J</span><span class="member-initial" aria-hidden="true">A</span></div>
+      </figure>
     </div>
   </section>
 
@@ -284,7 +295,7 @@
         </div>
         <div class="founder-profile">
           <img src="founders/janice.webp" width="80" height="80" alt="">
-          <h3 class="founder-signoff">Janice Ng <span>Co-founder · Former Senior Product Designer in Silicon Valley</span></h3>
+          <h3 class="founder-signoff">Janice Ng <span>Co-founder · Former Senior Product Designer at Cisco</span></h3>
         </div>
       </div>
     </div>
@@ -294,8 +305,8 @@
     <div class="wrap section-grid">
       <div>
         <p class="eyebrow">For coaches and businesses</p>
-        <h2 id="demo-title">See how INFORM fits your coaching.</h2>
-        <p>Tell us what you’d like to try. We’ll get in touch to arrange a demo or discuss an integration.</p>
+        <h2 id="demo-title">Bring video coaching to your business.</h2>
+        <p>Whether you’re an independent coach, a studio or a growing team, let’s explore how INFORM can work with the way you teach.</p>
         <a class="text-link" href="mailto:informmotionanalysis@gmail.com">Email us directly &#8594;</a>
       </div>
       <form method="post" class="demo-request-form" data-clarity-mask="true" data-demo-request>
@@ -305,7 +316,7 @@
         <label for="demo-email">Email address<input id="demo-email" name="email" type="email" autocomplete="email" required maxlength="254"></label>
         <label for="demo-business">Business or platform name <span>(optional)</span><input id="demo-business" name="business" autocomplete="organization" maxlength="180"></label>
         <label for="demo-focus">What would you like to explore?<textarea id="demo-focus" name="focus" rows="3" placeholder="Tell us about your coaching and what you’d like to see." maxlength="1500"></textarea></label>
-        <button class="btn" type="submit" data-inquiry-submit>Request a call</button>
+        <button class="btn" type="submit" data-inquiry-submit>Request a demo →</button>
         <div hidden aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
         <p class="demo-request-status" data-demo-request-status role="status" hidden></p>
       </form>
@@ -443,9 +454,8 @@
 </script>
 <script src="site-analytics.js?v=1" defer></script>
 <script src="home.js?v=motion-film-1" defer></script>
-<script src="coaching.js?v=events-1" defer></script>
+<script src="coaching.js?v=demo-2" defer></script>
 <script src="motion-updates.js?v=brand-2" data-updates-auto="false" defer></script>
 
 </body>
 </html>
-
