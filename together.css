@@ -127,3 +127,17 @@ body.home { --bg: #131513; --accent: #d0ed89; }
 .note-format svg { flex: none; }
 
 .highlights .lift-preview { display: block; height: auto; overflow: hidden; }
+
+#plans > div:last-child { container-type: inline-size; }
+#plans summary {
+  display: grid;
+  grid-template-columns: 4.35em .35em minmax(0, 1fr) .8em;
+  column-gap: .6em;
+  align-items: baseline;
+  font-size: 16px;
+  font-size: clamp(14px, 5cqi, 18px);
+}
+#plans summary::after { justify-self: end; }
+@container (max-width: 290px) {
+  #plans summary { column-gap: .3em; }
+}
