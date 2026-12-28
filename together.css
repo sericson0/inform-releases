@@ -115,3 +115,13 @@ body.home { --bg: #131513; --accent: #d0ed89; }
 @media (max-width:760px) { .note-examples { grid-template-columns:minmax(0,1fr); gap:16px; } }
 
 #coaches .btn { padding-inline: 17px; font-size: 15px; text-align: center; text-wrap: balance; }
+
+.note-chat .note-format {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 8px 0 5px;
+  color: var(--accent);
+  font: 600 13px/1.4 Inter, sans-serif;
+}
+.note-format svg { flex: none; }
