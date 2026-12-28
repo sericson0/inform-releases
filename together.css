@@ -79,3 +79,9 @@ body.home { --bg: #131513; --accent: #d0ed89; }
   .example { flex-direction: column-reverse; gap: 18px; }
   .example img { width: 48%; }
 }
+
+.founder-profile { display:flex; align-items:center; gap:16px; margin-top:22px; }
+.founder-profile img { width:clamp(64px,7vw,80px); height:auto; border-radius:50%; flex:none; }
+.founder-copy .founder-profile .founder-signoff { margin:0; line-height:1.4; }
+.founder-profile .founder-signoff span { display:block; margin-top:4px; text-wrap:pretty; }
+
