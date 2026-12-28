@@ -106,3 +106,5 @@ body.home { --bg: #131513; --accent: #d0ed89; }
 .note-moment { display:inline-flex; align-items:center; gap:5px; color:var(--accent); background:#d0ed8914; border-radius:6px; padding:2px 7px; font:600 13px/1.35 Inter,sans-serif; }
 .note-moment::before { content:""; border-left:6px solid currentColor; border-top:4px solid transparent; border-bottom:4px solid transparent; }
 @media (max-width:760px) { .note-examples { grid-template-columns:minmax(0,1fr); gap:16px; } }
+
+#coaches .btn { padding-inline: 17px; font-size: 15px; text-align: center; text-wrap: balance; }
