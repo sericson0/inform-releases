@@ -97,10 +97,17 @@ body.home { --bg: #131513; --accent: #d0ed89; }
 .note-chat h3 span, .note-role { font: 400 13px/1.4 Inter,sans-serif; letter-spacing:0; color:#b8bfb8; }
 .note-chat ol { margin:0; padding:clamp(16px,2.2vw,28px); list-style:none; display:grid; gap:20px; }
 .note-chat li { display:grid; grid-template-columns:34px 1fr; gap:12px; font:15px/1.45 Inter,sans-serif; }
-.note-avatar { display:grid; place-items:center; width:34px; height:34px; border-radius:50%; background:#d8c8f9; color:#211c29; font-weight:600; }
-.note-chat li:nth-child(2) .note-avatar { background:#f5ccab; }
-.note-chat + .note-chat .note-avatar { background:#b4dfd8; }
-.note-chat + .note-chat li:nth-child(2) .note-avatar { background:#b8cff5; }
+.note-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #353a34 url("img/note-avatars.jpg") no-repeat;
+  background-size: 200% 200%;
+}
+.avatar-maya { background-position: left top; }
+.avatar-elena { background-position: right top; }
+.avatar-julia { background-position: left bottom; }
+.avatar-leo { background-position: right bottom; }
 .note-chat li p { margin:3px 0 0; color:#e1e4df; font:inherit; }
 .note-role, .note-moment { margin-left:5px; }
 .note-moment { display:inline-flex; align-items:center; gap:5px; color:var(--accent); background:#d0ed8914; border-radius:6px; padding:2px 7px; font:600 13px/1.35 Inter,sans-serif; }
