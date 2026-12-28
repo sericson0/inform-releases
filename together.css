@@ -36,21 +36,22 @@ body.home { --bg: #131513; --accent: #d0ed89; }
 .together details[open] > summary::after { content: '−'; }
 .together details p { font-size: 16px; margin-bottom: 0; }
 
-/* A selected example shares one visual column with the other disclosures. */
-.together #features { display: block; position: relative; min-height: 830px; }
-#features > div { width: 49%; margin-left: auto; }
-.example img, .together .screen {
-  border-radius: 24px;
-  outline: 4px solid #353a34;
+.thread details:first-child { border: 0; }
+.thread details[open] summary { padding-bottom: 8px; }
+.thread details p { margin: 0; padding: 14px 0; }
+.together #features { display: block; }
+.highlights { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 5%; margin: 48px 0; }
+.highlights img, .together .screen, .example img {
+  border-radius: 20px;
+  outline: 3px solid #353a34;
 }
-.example img, #demos .reel {
-  position: absolute;
-  left: 10%;
-  top: 50%;
-  transform: translateY(-50%);
-  width: min(26%, 285px);
-}
+.highlights img { width: min(75%, 216px); margin: 0 auto 32px; }
+.highlights h3 { font: 500 clamp(21px, 2vw, 26px)/1.2 Inter, sans-serif; margin: 0; }
+.highlights p { font-size: 16px; }
+.example { display: flex; align-items: center; gap: 6%; margin: 20px auto; max-width: 690px; }
+.example img { width: min(35%, 190px); }
 .example small { display: block; margin-top: 16px; font-size: 11px; }
+#demos .reel { position: relative; margin: 22px auto; width: min(85%, 285px); }
 .portrait { grid-template-columns: 30% 1fr; max-width: 900px; margin: auto; border: 0; }
 .portrait img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 12px; }
 .portrait blockquote { font: clamp(22px, 2.5vw, 31px)/1.25 Georgia, serif; margin: 0; }
@@ -65,14 +66,14 @@ body.home { --bg: #131513; --accent: #d0ed89; }
   .together h1 { font-size: clamp(52px, 15vw, 90px); }
   .together figure { height: min(115vw, 590px); }
   .thread { padding: 10px 22px; }
-  .together #features { min-height: 0; }
-  #features > div { width: 100%; }
-  .example { display: flex; align-items: center; gap: 5%; margin-top: 18px; }
-  .example img, #demos .reel { position: relative; inset: auto; transform: none; width: min(34%, 154px); border-radius: 14px; }
-  #demos .reel { width: min(80%, 260px); margin: 20px auto; }
-  .example p { margin: 0; }
+  .highlights { grid-template-columns: 1fr; gap: 40px; margin: 32px 0; }
+  .highlights article { display: grid; grid-template-columns: 32% 1fr; column-gap: 6%; align-content: center; }
+  .highlights img { width: 100%; max-width: 155px; grid-row: 1 / 4; margin: auto; border-radius: 12px; }
+  .highlights h3 { align-self: end; }
+  .highlights p { margin: 10px 0; font-size: 15px; }
+  .highlights small { font-size: 10px; }
   .portrait img { width: 140px; }
-  .together .screen { display: none; }
+  .together .screen { width: min(65%, 205px); }
 }
 @media (max-width: 405px) {
   .example { flex-direction: column-reverse; gap: 18px; }
