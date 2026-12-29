@@ -81,11 +81,11 @@ body.home { --bg: #131513; --accent: #d0ed89; }
 
 
 .coach-demo { position: relative; }
-.coach-demo > img { display: block; width: 100%; height: auto; border-radius: inherit; }
+.coach-demo > .dance-review, .coach-demo > img { display: block; width: 100%; height: auto; border-radius: inherit; }
 .coach-demo > .coach-video {
   position: absolute;
-  left: 74%;
-  top: 32.03%;
+  left: 82%;
+  top: 63%;
   width: 27.8%;
   transform: translate(-50%, -50%);
   border-radius: 50%;
@@ -214,3 +214,9 @@ body.home { --bg: #131513; --accent: #d0ed89; }
 @media (max-width: 400px) {
   .library-row .member-initial { width: 22px; height: 22px; font-size: 11px; }
 }
+
+.together .hero-thread { padding-left: 54px; }
+.hero-thread .note-avatar { position:absolute; left:14px; width:30px; height:30px; }
+.hero-thread .avatar-coach { background: url("img/iphone/review-coach.jpg") center / cover; }
+
+.dance-review image { filter: brightness(.87) saturate(.74) contrast(1.04); }
