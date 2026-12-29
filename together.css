@@ -217,6 +217,7 @@ body.home { --bg: #131513; --accent: #d0ed89; }
 
 .together .hero-thread { padding-left: 54px; }
 .hero-thread .note-avatar { position:absolute; left:14px; width:30px; height:30px; }
-.hero-thread .avatar-coach { background: url("img/iphone/review-coach.jpg") center / cover; }
+.hero-thread .note-avatar { background: url("img/ballet-avatars.jpg") left center / 200% 100% no-repeat; }
+.hero-thread .avatar-coach { background-position: right center; }
 
 .dance-review image { filter: brightness(.87) saturate(.74) contrast(1.04); }
