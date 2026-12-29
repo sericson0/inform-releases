@@ -21,9 +21,9 @@ body.home { --bg: #131513; --accent: #d0ed89; }
 .together p { color: #c6c8c1; max-width: 460px; margin: 16px 0; }
 .together .intro p { max-width: 390px; font-size: 20px; }
 .together aside { margin-top: 16px; color: var(--muted); font-size: 14px; }
-.together figure { margin: 0; position: relative; overflow: hidden; border-radius: 21px; height: clamp(435px, 47vw, 640px); }
-.together figure img { width: 112%; max-width: none; margin: -4% -6%; }
-.together figcaption { position: absolute; inset: auto 6% 5%; background: #141713f2; padding: 17px 21px; border-radius: 15px; font-size: 16px; }
+.together figure { margin: 0; position: relative; overflow: hidden; border-radius: 21px; padding: calc(min(80%, 416px) + 22px) 6% 5%; }
+.together figure img { position: absolute; inset: 0 auto auto -6%; width: 112%; max-width: none; margin-top: -25%; }
+.together figcaption { position: relative; background: #141713f2; padding: 17px 21px; border-radius: 15px; font-size: 16px; }
 .together figcaption b { color: var(--accent); margin-right: 12px; }
 .together details { border-top: 1px solid #8886; padding: 16px 0; }
 .together summary { cursor: pointer; font-size: 18px; display: flex; justify-content: space-between; gap: 8px; list-style: none; }
@@ -57,7 +57,7 @@ body.home { --bg: #131513; --accent: #d0ed89; }
 @media (max-width: 760px) {
   .together section, .portrait { grid-template-columns: minmax(0, 1fr); gap: 24px; }
   .together h1 { font-size: clamp(52px, 15vw, 90px); }
-  .together figure { height: min(115vw, 590px); }
+  .together figure { width: min(100%, 520px); justify-self: center; }
   .highlights { grid-template-columns: 1fr; gap: 40px; margin: 32px 0; }
   .highlights article { display: grid; grid-template-columns: 32% 1fr; column-gap: 6%; align-content: center; }
   .highlights :is(img, .lift-preview) { width: 100%; max-width: 155px; grid-row: 1 / 4; margin: auto; border-radius: 12px; }
