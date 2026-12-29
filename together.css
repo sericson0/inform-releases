@@ -74,6 +74,8 @@ body.home { --bg: #131513; --accent: #d0ed89; }
 
 .founder-profile { display:flex; align-items:center; gap:16px; margin-top:22px; }
 .founder-profile img { width:clamp(64px,7vw,80px); height:auto; border-radius:50%; flex:none; }
+.founder-profile .sean-portrait { width:clamp(64px,7vw,80px); aspect-ratio:1; flex:none; border-radius:50%; overflow:hidden; }
+.founder-profile .sean-portrait img { display:block; width:100%; transform:scale(1.23); transform-origin:46% 20%; }
 .founder-copy .founder-profile .founder-signoff { margin:0; line-height:1.4; }
 .founder-profile .founder-signoff span { display:block; margin-top:4px; text-wrap:pretty; }
 
